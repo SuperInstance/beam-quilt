@@ -6,6 +6,10 @@ don't just log it."*
 
 No big model is consulted at any point below. Follow the transmissions.
 
+*A story, not a program: nothing here runs, and the numbers are illustrative.
+Its deadband is the early go / no-go / ask-again kind; [SPEC.md](../SPEC.md) §3
+has since made it a band and a yaw-time.*
+
 ## Seam 0 — the prism (docs/03)
 
 A prism patch receives the transcription. It does not act on it. It
