@@ -19,6 +19,12 @@ command. This repo works out why both readings use identical machinery, and
 why the difference is not coordination. The difference is **consent, opacity,
 and irreversibility**.
 
+**In one screen.** This repo is the study and its rules; there is nothing here
+to install. Read the five sentences below, then the chapters in order. The
+testable rules are in [SPEC.md](SPEC.md), and a Python build of part of them
+is [quilt-engine](https://github.com/SuperInstance/quilt-engine), with a
+[row-by-row account of what it does and does not yet do](https://github.com/SuperInstance/quilt-engine/blob/main/docs/conformance.md).
+
 ## The core in five sentences
 
 1. The minimal unit of everything here is a **transmission**: a state passes
@@ -42,6 +48,10 @@ and irreversibility**.
    patch can reach inside another. Like processes on the BEAM virtual
    machine, patches share no state; influence is only ever a *proposal*
    sent across a seam, and the receiver's own transition decides.
+
+*On sentence 3: [SPEC.md](SPEC.md) v1.1 has since sharpened the deadband. It is
+now a band and a yaw-time around the receiver's expected course, and "ask
+another question" is one of the responses once an excursion has lasted.*
 
 ## Reading path
 
@@ -68,7 +78,7 @@ scope.
 
 ## How this relates to the sibling repos
 
-This repo is the *synthesis*. The components live elsewhere and predate it:
+This repo is the *synthesis*. The components live elsewhere. These predate it:
 
 - **jev-semantic** — the working Jev: judgment log, question tree, a small
   student judge (6.8M parameters; measured 12.3 ms p50 at 4 threads on a
@@ -79,6 +89,10 @@ This repo is the *synthesis*. The components live elsewhere and predate it:
   markdown/JSON surface with powerful payloads underneath.
 - **ai-writings / the deep-dive page** — the evidence base on Anthropic's
   experiments, with measured and projected claims kept separate.
+
+And one came after it:
+[quilt-engine](https://github.com/SuperInstance/quilt-engine), the envelope and
+the Jev pair in Python.
 
 Where this study states a measured fact about someone else's system, it cites
 the source. Where it synthesizes, it says so.
@@ -101,3 +115,5 @@ the source. Where it synthesizes, it says so.
 Design study v0, 2026-10-21. Written from a conversation, published as
 prior art while the thinking is fresh. Implementation is deliberately out of
 scope here; the sibling repos carry the code.
+
+To check the documents' own links: `python3 tools/check_docs.py`.

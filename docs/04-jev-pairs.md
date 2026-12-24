@@ -56,6 +56,10 @@ judges describe the real one.
 
 ## The deadband
 
+*This is the first telling. [SPEC.md](../SPEC.md) §3 (v1.1 on) is the rule now:
+a band and a yaw-time around the receiver's expected course, with Hold,
+HoldWatch and Act.*
+
 Between go and no-go there must be a third region, or the system will
 collapse to verdicts it hasn't earned. In the deadband, the receiver's
 honest answers are: *hold; ask one more angled question; escalate to an
